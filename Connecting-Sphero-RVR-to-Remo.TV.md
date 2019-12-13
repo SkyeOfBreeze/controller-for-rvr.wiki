@@ -22,7 +22,7 @@ GitHub (Always the latest version):
 
 - https://github.com/btelman96/controller-for-rvr/releases
 
-Google Play Store (Might be behind sometimes): 
+Google Play Store (Coming Soon)(Might be behind sometimes): 
 
 - https://play.google.com/store/apps/details?id=org.btelman.controller.rvr
 

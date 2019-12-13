@@ -25,6 +25,7 @@ GitHub (Always the latest version):
 Google Play Store (Coming Soon)(Might be behind sometimes): 
 
 - https://play.google.com/store/apps/details?id=org.btelman.controller.rvr
+- (Alpha, same version as GitHub usually) https://play.google.com/apps/testing/org.btelman.controller.rvr
 
 ## Setting up the Remo app
 

@@ -1,4 +1,4 @@
-Remo.TV is a telepresence platform for robots and optionally allows control of the robot by other people on the site. Please see the disclaimer at the bottom for potential security/privacy concerns related to use of Remo.TV.
+Remo.TV is a telepresence platform for robots and optionally allows control of the robot by other people on the site. Please see the disclaimer at the bottom for potential security/privacy concerns related to use of Remo.TV. Use of Remo.TV is not covered by the Privacy Policy for this app, since I have no control over what Remo.TV does.
 
 There are two versions of robots that can be built so far.
 
@@ -57,4 +57,3 @@ Please feel free to open an issue here if you have any questions of how to use t
 Remo.TV allows controlling of real/virtual robots, and utilizes a camera and microphone to allow people to see and hear the environment the robot is in. If enabled in the robot app settings, they can also communicate with you or their environment. The server that the robot is a part of can also be set to private mode to only allow trusted users to access the robot if there are any concerns.
 
 There are settings in the Remo.TV controller app for disabling camera, microphone, and text to speech, but they may limit functionality when disabled.
-

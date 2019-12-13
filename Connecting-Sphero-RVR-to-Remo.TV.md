@@ -12,12 +12,19 @@ This guide will cover setting this app up with the Android version of the Remo r
 
 Install the Remo Controller for Android at [https://github.com/remotv/controller-for-android](https://github.com/remotv/controller-for-android) by grabbing the APK from the latest release, or building from source using Android Studio or command line.
 
-Release: [https://github.com/remotv/controller-for-android/releases](https://github.com/remotv/controller-for-android/releases)
+Release: 
+
+- [https://github.com/remotv/controller-for-android/releases](https://github.com/remotv/controller-for-android/releases)
 
 Install the Controller for RVR (Unofficial) app from either the github releases or from the Google Play store.
 
-GitHub (Always the latest version): https://github.com/btelman96/controller-for-rvr/releases
-Google Play Store (Might be behind sometimes): https://play.google.com/store/apps/details?id=org.btelman.controller.rvr
+GitHub (Always the latest version): 
+
+- https://github.com/btelman96/controller-for-rvr/releases
+
+Google Play Store (Might be behind sometimes): 
+
+- https://play.google.com/store/apps/details?id=org.btelman.controller.rvr
 
 ## Setting up the Remo app
 

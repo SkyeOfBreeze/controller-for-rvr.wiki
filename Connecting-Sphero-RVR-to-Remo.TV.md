@@ -52,8 +52,15 @@ Now that you have setup the app for general use, we are going to enable some mor
 
 Please feel free to open an issue here if you have any questions of how to use the app, or if the steps are not easy to follow. I am open to making the documentation better if there are issues with it
 
+## Optional hardware to mount the phone to the RVR for portability
+
+- https://www.amazon.com/Tripod-Adapter-WixGear-Smartphone-Smartphones/dp/B01KGIH08K/ref=sr_1_3?keywords=WixGear&qid=1576214905&sr=8-3
+- M5 Bolt to bolt on the phone mount
+
 ## Disclaimer
 
 Remo.TV allows controlling of real/virtual robots, and utilizes a camera and microphone to allow people to see and hear the environment the robot is in. If enabled in the robot app settings, they can also communicate with you or their environment. The server that the robot is a part of can also be set to private mode to only allow trusted users to access the robot if there are any concerns.
 
 There are settings in the Remo.TV controller app for disabling camera, microphone, and text to speech, but they may limit functionality when disabled.
+
+I am not responsible for damages that may occur to the robot or phone while using this app with Remo.TV. Make sure the robot has a safe environment free of stairwells or falling items, or buy a gate for it to restrict access to certain areas.
